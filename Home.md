@@ -22,6 +22,7 @@ Team Photo....
 
 ## KPIs:
 * atleast 5 Key Performance Indicators - how is the ’success’ of the project measured?
+- 
 
 ## System Overview 
 * (Hardware Architecture - block diagram of system, Top-level flow chart of software implementation (mote and PC).
