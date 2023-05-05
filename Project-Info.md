@@ -10,15 +10,16 @@ CSSE4011 Project
 	- Probably not by the looks of it uses CLI interface ? not sure if this is just with the SDK
 - [ ] Make sense of the CLI commands if the above is true
 
-***Radar Module Resources 
+***Radar Module Resources***
 - https://dev.ti.com/tirex/explore/node?node=A__AGvTEJkh-csqqwXnVhDbTQ__radar_toolbox__1AslXXD__LATEST (How the byte packets are sent )
 - https://github.com/nevinsehbal/TI_awr1843_Uart_Parser
 
 - [GitHub - ibaiGorordo/AWR1843-Read-Data-Python-MMWAVE-SDK-3-: Python program to read and plot the data in real time from the AWR1843 mmWave radar board (MMWAVE SDK 3)](https://github.com/ibaiGorordo/AWR1843-Read-Data-Python-MMWAVE-SDK-3-)
 
-**Occupancy Tracker
+**Occupancy Tracker**
 https://dev.ti.com/tirex/explore/node?node=A__AAuDdt.wtlplqcBoTFXitg__radar_toolbox__1AslXXD__LATEST
-
+***Flashing Link***
+https://dev.ti.com/tirex/explore/node?node=A__AOJgwAYscJOUPEaB-c-y7A__radar_toolbox__1AslXXD__LATEST
 
 """"
 screen  /dev/ttyACM0 1152000 -> CLI port  (Send commands through CLI port)
