@@ -29,7 +29,8 @@ Team Photo....
 
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
-The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being an integrated single-chip, it obtains the following capabilities :
+
+The AWR1843BOOST is a 77GHz mmWave sensor, with the AWR1843 being an integrated single-chip obtaining the following capabilities :
 - 4 receive channels and 3 transmission channels, 
 - UART, SPI, and I2C capabilities.
 - 6 ADC channels, where LVDs interface can be applied to obtain raw ADC data. 
