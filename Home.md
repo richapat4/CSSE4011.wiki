@@ -25,10 +25,27 @@ Team Photo....
 - 
 
 ## System Overview 
-* (Hardware Architecture - block diagram of system, Top-level flow chart of software implementation (mote and PC).
+* (Hardware Architecture - block diagram of the system, Top-level flow chart of software implementation (mote and PC).
 
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
+The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being an integrated single-chip, it obtains the following capabilities :
+- 4 receive channels and 3 transmission channels, 
+- UART, SPI, and I2C capabilities.
+- 6 ADC channels, where LVDs interface can be applied to obtain raw ADC data. 
+
+The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to transmit data. 
+
+The following implementation shall use AWR1843's UART transmission, which will be directly interfaced to the PC via a USB-UART bridge.  
+PC shall then communicate to the Web Server hosted on InfluxDB via ... protocols. 
+
+
+![blockDiagram drawio](https://user-images.githubusercontent.com/88353648/236673603-3de1f1ad-763e-498e-9d7f-b0e535c95e52.png)
+
+
+### Data Type ###
+
+ and CAN interface to retrieve Type-length-value (TLV) packets. The 
 
 ## Wireless Network Communication or IoT protocols/Web dashboards
 * What is the network topology or IoT protocols used? What protocols are used and how? What is sort of data rate is required? Should also include a message protocol diagram.
