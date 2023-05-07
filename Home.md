@@ -44,8 +44,8 @@ PC shall then communicate to the Web Server hosted on InfluxDB via ... protocols
 
 
 ### Data Type ###
-
  and CAN interface to retrieve Type-length-value (TLV) packets. The 
+
 
 ## Wireless Network Communication or IoT protocols/Web dashboards
 * What is the network topology or IoT protocols used? What protocols are used and how? What is sort of data rate is required? Should also include a message protocol diagram.
