@@ -41,8 +41,6 @@ The following implementation shall use AWR1843's UART transmission, which will b
 PC shall then communicate to the Web Server hosted on InfluxDB via ... protocols. 
 
 
-![blockDiagram drawio](https://user-images.githubusercontent.com/88353648/236673603-3de1f1ad-763e-498e-9d7f-b0e535c95e52.png)
-
 
 ### Data Type ###
 
