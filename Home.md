@@ -19,10 +19,22 @@ Team Photo....
 
 ## Project and Scenario Description:
 * (e.g. what is the project)
+###The project aims to develop a system that can accurately detect and track the number of occupants in a room using mmW radar technology. The system will be interfaced with different devices such as ESP32, STM32 Discovery, Jetson Nano/NX, or Linux/windows-based PCs. A system that uses machine learning algorithms will be developed to provide real-time information of indoor room occupancy.
+The system will also relay the information back to an online dashboard accessible via a web browser or mobile app. The online dashboard will display the real-time occupancy count, historical data, and other analytics, such as average occupancy, peak occupancy, and occupancy trends. The mmW radar system used in this project is the AWR1843, and the system will be evaluated based on various technical and non-technical KPIs, such as accuracy, latency, scalability, resolution, and durability. 
+
 
 ## KPIs:
 * atleast 5 Key Performance Indicators - how is the ’success’ of the project measured?
-- 
+###1. Accuracy
+####This KPI measures how accurately the mmW radar system can detect the number of occupants in the room. The accuracy can be expressed as a percentage of correctly detected occupants or as an error rate.
+###2. Latency / Response time
+This KPI measures the time it takes for the mmW radar system to detect occupancy and relay the information to the online dashboard. A lower latency is desirable to provide real-time monitoring of room occupancy.
+###3. Scalability
+####This KPI measures the time it takes for the mmW radar system to detect occupancy and relay the information to the online dashboard. A lower latency is desirable to provide real-time monitoring of room occupancy.
+###4. Resolution
+####This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments.
+###4. Durability
+This KPI measures the ability of the mmW radar system to withstand physical or environmental stresses, such as shock, vibration, or temperature variations. A durable system can increase the system's lifespan.
 
 ## System Overview 
 * (Hardware Architecture - block diagram of the system, Top-level flow chart of software implementation (mote and PC).
