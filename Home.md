@@ -23,7 +23,7 @@ The system will also relay the information back to an online dashboard accessibl
 
 
 ## KPIs: atleast 5 Key Performance Indicators - how is the ’success’ of the project measured?
-*Accuracy
+Accuracy
 ####This KPI measures how accurately the mmW radar system can detect the number of occupants in the room. The accuracy can be expressed as a percentage of correctly detected occupants or as an error rate.
 ###2. Latency / Response time
 This KPI measures the time it takes for the mmW radar system to detect occupancy and relay the information to the online dashboard. A lower latency is desirable to provide real-time monitoring of room occupancy.
