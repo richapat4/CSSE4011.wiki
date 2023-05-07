@@ -40,6 +40,7 @@ The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to
 The following implementation shall use AWR1843's UART transmission, which will be directly interfaced to the PC via a USB-UART bridge.  
 PC shall then communicate to the Web Server hosted on InfluxDB via ... protocols. 
 
+![blockDiagram drawio (2)](https://user-images.githubusercontent.com/88353648/236674372-68d4fed9-78a8-43eb-a1e4-72fb93e6d60b.png)
 
 
 ### Data Type ###
