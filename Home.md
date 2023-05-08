@@ -22,7 +22,7 @@ The project aims to develop a system that can accurately detect and track the nu
 The system will also relay the information back to an online dashboard accessible via a web browser or mobile app. The online dashboard will display the real-time occupancy count, historical data, and other analytics, such as average occupancy, peak occupancy, and occupancy trends. The mmW radar system used in this project is the AWR1843, and the system will be evaluated based on various technical and non-technical KPIs, such as accuracy, latency, scalability, resolution, and durability. 
 
 
-## KPIs: atleast 5 Key Performance Indicators - how is the ’success’ of the project measured?
+## KPIs
 - Latency - mmW Rader: 
  This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy.
 - Latency - Web dashboard:
