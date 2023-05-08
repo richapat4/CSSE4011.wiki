@@ -26,7 +26,7 @@ The system will also relay the information back to an online dashboard accessibl
 - Latency - mmW Rader: 
  This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy.
 - Latency - Web dashboard:
- This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy. 
+ This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update time of 2 seconds. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
 - Accuracy - Local GUI:
  This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with a precision of ±5%.
 - Latency - Local GUI: 
