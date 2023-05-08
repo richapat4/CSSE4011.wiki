@@ -24,6 +24,9 @@ https://dev.ti.com/tirex/explore/node?node=A__AAuDdt.wtlplqcBoTFXitg__radar_tool
 
 https://dev.ti.com/tirex/explore/node?node=A__AOJgwAYscJOUPEaB-c-y7A__radar_toolbox__1AslXXD__LATEST
 
+**Demo Visualiser for SDK 3.5**
+https://dev.ti.com/gallery/view/mmwave/mmWave_Demo_Visualizer/ver/3.6.0/
+
 
 screen  /dev/ttyACM0 1152000 -> CLI port  (Send commands through CLI port)
 screen  /dev/ttyACM1 1152000 -> data port 
