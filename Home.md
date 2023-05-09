@@ -37,6 +37,8 @@ This KPI measures the ability of the mmW radar system to withstand physical or e
 ## System Overview 
 * (Hardware Architecture - block diagram of the system, Top-level flow chart of software implementation (mote and PC).
 
+<img width="859" alt="SystemOverview" src="https://user-images.githubusercontent.com/88353648/236978099-de78d85f-ccc0-4101-a276-d6d868ebfc9c.png">
+
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
 
@@ -46,6 +48,11 @@ The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to
 
 The following implementation shall utilise the AWR1843's UART transmission, which shall be directly interfaced to the PC via a USB-UART bridge.  
 PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of  receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
+
+<img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
+
+
+<img width="602" alt="AWRSensorIntegration" src="https://user-images.githubusercontent.com/88353648/236978088-97c12acf-992f-4533-9676-ed5db39e3753.png">
 
 
 ### Data Description
