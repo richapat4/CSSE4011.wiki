@@ -2,21 +2,21 @@
 ## Short name: Frigg-Indigo
 
 ### Team Members
-Richa Patel. 
+#### Richa Patel. 
     Contribution:  
 
-David Gaul. 
-    Contribution:
+#### David Gaul. 
+    
 
 David has several roles in the team. For the milestone, he must first create the project overview for the wireless network communication and IoT protocols. He must discuss, in detail, the protocols use, the data rate required and include accompanying message protocol diagrams. Next, he will be working with Richa to configure and run the AWR1843Boost for human occupancy detection. Together they must download and configure the necessary software, locate binary flashing files and have the system ready for booting with Gabby and Haemin’s configuration files. Once that has been achieved and receiving of data is complete, he will then be focusing on parsing data, storing it on InfluxDB and viewing the output through Grafana. He will use USB-serial and FluxQL protocols to achieve this. Following this, he will commence working on the software side, providing assistance with developing a GUI whilst maintaining an advisory role on the machine learning aspects of the project.
 
 Also as elected fearless leader, it is David’s job to enforce team happiness, compliance and settle disputes. 
 
 
-Haemin Kim. 
+#### Haemin Kim. 
     Contribution:
 
-Gabrielle Wehr. 
+#### Gabrielle Wehr. 
     Contribution:
 
 Team Photo....
