@@ -95,7 +95,7 @@ There are several important components that will serve as the anchor points for 
 In order to view the output data from the mmWave system on a web dashboard, it must first be stored on a cloud database. InfluxDB has been selected for this purpose as it is a mature service that is compatible with a wide array of IoT dashboards.
 InfluxDB has a uniquely devised query language called FluxQL that will be used for communications between the CPU and web database. An example of the FluxQL messaging protocol is as follows:
 
-<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+<img width="482" alt="flux_example" src="https://user-images.githubusercontent.com/129807530/237015470-638a0b3f-af28-469f-bdcc-1a3994666ab9.PNG">
 
 Since FluxQL does not have a pre-determined data sending rate, it is difficult to approximate the speed with which data will be able to be stored on the cloud. The factors which determine the rate of upload from the cpu include:
 •	Hardware specifications and resources
@@ -111,13 +111,13 @@ As such, there will be no change to the messaging protocol. However, due to the 
 
 The messaging protocols used between each of the stages, along with their data sending rate are included below:
 
-<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+<img width="408" alt="coms_table" src="https://user-images.githubusercontent.com/129807530/237015543-b9705336-67b0-42f3-94d6-a73cca2dad4c.PNG">
 
 Lastly, the messaging protocol diagram, along with a visually pleasing graphical representation are as follows:
 
-<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+<img width="443" alt="message_protocol" src="https://user-images.githubusercontent.com/129807530/237015510-f7b78217-bbfe-4c14-a5df-024fc2367e01.PNG">
 
-<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+<img width="443" alt="visual_graphic" src="https://user-images.githubusercontent.com/129807530/237015527-65cfcc75-ac32-42bf-9eca-8bbcb415365f.PNG">
 
 ## Algorithms schemes used
 * e.g. Machine learning approaches
