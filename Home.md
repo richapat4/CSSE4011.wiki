@@ -56,7 +56,6 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
 The CAN Interface consists of : 
 - ***Frame Header***
 	- Contains information on the Total packet length, the number of objects detected and number of TLVs
-	- 
 
 - ***TLV Header***
 	- **Type** - The types of messages within the payload 
