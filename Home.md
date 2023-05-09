@@ -88,7 +88,36 @@ For the number of TLVs and objects detected provided by the Frame Header, a TLV 
 
 
 ## Wireless Network Communication or IoT protocols/Web dashboards
-* What is the network topology or IoT protocols used? What protocols are used and how? What is sort of data rate is required? Should also include a message protocol diagram.
+
+There are several important components that will serve as the anchor points for the communication systems. The serial communications will not be discussed as part of the network architecture, as they have been covered in detail in the ‘System Overview’ and ‘Sensor Integration’ parts of this report.
+
+### CPU to InfluxDB
+In order to view the output data from the mmWave system on a web dashboard, it must first be stored on a cloud database. InfluxDB has been selected for this purpose as it is a mature service that is compatible with a wide array of IoT dashboards.
+InfluxDB has a uniquely devised query language called FluxQL that will be used for communications between the CPU and web database. An example of the FluxQL messaging protocol is as follows:
+
+<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+
+Since FluxQL does not have a pre-determined data sending rate, it is difficult to approximate the speed with which data will be able to be stored on the cloud. The factors which determine the rate of upload from the cpu include:
+•	Hardware specifications and resources
+•	Network connection
+•	InfluxDB write settings
+•	Data format and size
+It will be reasonable to assume that InfluxDB will not be able to operate fast enough to keep up with the AWR’s max data rate of 921’600 bits/s. That being said, it has been observed through testing that the sensors aren’t able to transmit information this fast, thus vastly reducing the amount of workload that InfluxDB will have to keep up with. 
+To keep up with Grafana, the CPU must be able to upload to InfluxDB at a rate of 0.2Hz, or once every 5 seconds. For practical purposes, a speed of 3-4Hz will be far more desirable.  
+
+### InfluxDB to Grafana
+Grafana has been selected as the web dashboard in this project due to its compatibility with InfluxDB. Grafana is similarly capable of communicating using FluxQL protocols, and the reading of information through this method will be almost identical. 
+As such, there will be no change to the messaging protocol. However, due to the refresh speed of Grafana, there are much lower sending speed requirements for this final step. Grafana’s greatest refresh rate is 0.2Hz; every 5 seconds. There is no way to exceed this hard limit.
+
+The messaging protocols used between each of the stages, along with their data sending rate are included below:
+
+<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+
+Lastly, the messaging protocol diagram, along with a visually pleasing graphical representation are as follows:
+
+<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
+
+<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
 
 ## Algorithms schemes used
 * e.g. Machine learning approaches
