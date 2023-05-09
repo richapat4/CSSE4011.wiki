@@ -58,6 +58,8 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
 **Data Packets** 
  The CAN interface is utilized to retrieve Type-length-value (TLV) packets from the UART2 COMS port. 
 
+<img width="241" alt="DataTypes" src="https://user-images.githubusercontent.com/88353648/236980768-b2d65c05-9490-4933-bb70-469efc291ce6.png">
+
 
 - ***Frame Header***
 	- Contains information on the Total packet length, the number of objects detected, and number of TLVs
@@ -74,9 +76,9 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
 For the number of TLVs and objects detected provided by the Frame Header, a TLV packet is sent, containing data for each of the numbers of objects detected. 
 
 
-***Type 1 Data Format***
+***Type 1 data format for each object detected***
 
-<img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
+<img width="556" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236980813-02b81333-639b-43cb-8547-bbbc71855d13.png">
 
 
 **Configuration Parameters** 
