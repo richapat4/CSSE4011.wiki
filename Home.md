@@ -49,8 +49,6 @@ The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to
 The following implementation shall utilise the AWR1843's UART transmission, which shall be directly interfaced to the PC via a USB-UART bridge.  
 PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of  receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
 
-<img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
-
 
 <img width="602" alt="AWRSensorIntegration" src="https://user-images.githubusercontent.com/88353648/236978088-97c12acf-992f-4533-9676-ed5db39e3753.png">
 
@@ -70,6 +68,9 @@ The CAN Interface consists of :
 - ***Type Identifiers*** 
 	- Type Identifiers range from 1 to 9. 
 	- Type 1 MMWDEMO_UART_MSG_DETECTED_POINTS shall be primarily used
+
+<img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
+****Type 1 Data Format****
 	- Types 2 and 3 (MMWDEMO_UART_MSG_RANGE_PROFILE  and MMWDEMO_OUTPUT_MSG_NOISE_PROFILE) may also be used in this implementation
 	
  For each of the number of objects detected based on the Frame Header a TLV Packet is sent, along with it's corresponding Types of Data.
