@@ -40,22 +40,38 @@ This KPI measures the ability of the mmW radar system to withstand physical or e
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
 
-The AWR1843BOOST is a 77GHz mmWave sensor, with the AWR1843 being an integrated single-chip obtaining the following capabilities :
-- 4 receive channels and 3 transmission channels, 
-- UART, SPI, and I2C capabilities.
-- 6 ADC channels, where LVDs interface can be applied to obtain raw ADC data. 
+The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being a integrated single-chip. The AWR1843 has four receive channels and three transmission channels, along with UART,SPI and I2C capabilities. The board additionally integrates 6 ADC channels, where LVDs interface can be utilised to obtain raw ADC data.  
 
 The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to transmit data. 
 
-The following implementation shall use AWR1843's UART transmission, which will be directly interfaced to the PC via a USB-UART bridge.  
-PC shall then communicate to the Web Server hosted on InfluxDB via FluxQL. 
-
-![blockDiagram drawio (2)](https://user-images.githubusercontent.com/88353648/236674372-68d4fed9-78a8-43eb-a1e4-72fb93e6d60b.png)
+The following implementation shall utilise the AWR1843's UART transmission, which shall be directly interfaced to the PC via a USB-UART bridge.  
+PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of  receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
 
 
-### Data Type ###
+### Data Description
 
- The CAN interface to retrieve Type-length-value (TLV) packets. The 
+**Data Packets** 
+ The CAN interface is utilised to retrieve Type-length-value (TLV) packets. From the UART2 Data COMS port. 
+ 
+The CAN Interface consists of : 
+- ***Frame Header***
+	- Contains information on the Total packet length, the number of objects detected and number of TLVs
+	- 
+
+- ***TLV Header***
+	- **Type** - The types of messages within the payload 
+	- **Length** - the length of the payload in bytes 
+- ***Type Identifiers*** 
+	- Type Identifiers range from 1 to 9. 
+	- Type 1 MMWDEMO_UART_MSG_DETECTED_POINTS shall be primarily used
+	- Types 2 and 3 (MMWDEMO_UART_MSG_RANGE_PROFILE  and MMWDEMO_OUTPUT_MSG_NOISE_PROFILE) may also be used in this implementation
+	
+ For each of the number of objects detected based on the Frame Header a TLV Packet is sent, along with it's corresponding Types of Data.
+
+**Configuration Parameters** 
+- The mmWave SDK 3.5 provides a Command Line Interface, which is used to set configuration parameters for the AWR1843, such as the sensorPosition, the outputsample rate, the length of chirp signals. Along with what data types to request 
+
+- The CLI Interface is accessed through the UART1 COMS Port.
 
 
 ## Wireless Network Communication or IoT protocols/Web dashboards
