@@ -60,7 +60,7 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
 
 <img width="241" alt="DataTypes" src="https://user-images.githubusercontent.com/88353648/236980768-b2d65c05-9490-4933-bb70-469efc291ce6.png">
 
-([Reference]: https://dev.ti.com/tirex/explore/node?node=A__ADnbI7zK9bSRgZqeAxprvQ__radar_toolbox__1AslXXD__LATEST)
+Reference: https://dev.ti.com/tirex/explore/node?node=A__ADnbI7zK9bSRgZqeAxprvQ__radar_toolbox__1AslXXD__LATEST
 - ***Frame Header***
 	- Contains information on the Total packet length, the number of objects detected, and number of TLVs
 
