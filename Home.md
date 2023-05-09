@@ -8,6 +8,11 @@ Richa Patel.
 David Gaul. 
     Contribution:
 
+David has several roles in the team. For the milestone, he must first create the project overview for the wireless network communication and IoT protocols. He must discuss, in detail, the protocols use, the data rate required and include accompanying message protocol diagrams. Next, he will be working with Richa to configure and run the AWR1843Boost for human occupancy detection. Together they must download and configure the necessary software, locate binary flashing files and have the system ready for booting with Gabby and Haemin’s configuration files. Once that has been achieved and receiving of data is complete, he will then be focusing on parsing data, storing it on InfluxDB and viewing the output through Grafana. He will use USB-serial and FluxQL protocols to achieve this. Following this, he will commence working on the software side, providing assistance with developing a GUI whilst maintaining an advisory role on the machine learning aspects of the project.
+
+Also as elected fearless leader, it is David’s job to enforce team happiness, compliance and settle disputes. 
+
+
 Haemin Kim. 
     Contribution:
 
@@ -98,10 +103,12 @@ InfluxDB has a uniquely devised query language called FluxQL that will be used f
 <img width="482" alt="flux_example" src="https://user-images.githubusercontent.com/129807530/237015470-638a0b3f-af28-469f-bdcc-1a3994666ab9.PNG">
 
 Since FluxQL does not have a pre-determined data sending rate, it is difficult to approximate the speed with which data will be able to be stored on the cloud. The factors which determine the rate of upload from the cpu include:
+
 * Hardware specifications and resources
 * Network connection
 * InfluxDB write settings
 * Data format and size
+
 It will be reasonable to assume that InfluxDB will not be able to operate fast enough to keep up with the AWR’s max data rate of 921’600 bits/s. That being said, it has been observed through testing that the sensors aren’t able to transmit information this fast, thus vastly reducing the amount of workload that InfluxDB will have to keep up with. 
 To keep up with Grafana, the CPU must be able to upload to InfluxDB at a rate of 0.2Hz, or once every 5 seconds. For practical purposes, a speed of 3-4Hz will be far more desirable.  
 
