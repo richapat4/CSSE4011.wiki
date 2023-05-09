@@ -68,12 +68,12 @@ The CAN Interface consists of :
 - ***Type Identifiers*** 
 	- Type Identifiers range from 1 to 9. 
 	- Type 1 MMWDEMO_UART_MSG_DETECTED_POINTS shall be primarily used
+	- Types 2 and 3 (MMWDEMO_UART_MSG_RANGE_PROFILE  and MMWDEMO_OUTPUT_MSG_NOISE_PROFILE) may also be used in this implementation
 
 ***Type 1 Data Format***
+
 <img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
 
-	- Types 2 and 3 (MMWDEMO_UART_MSG_RANGE_PROFILE  and MMWDEMO_OUTPUT_MSG_NOISE_PROFILE) may also be used in this implementation
-	
  For each of the number of objects detected based on the Frame Header a TLV Packet is sent, along with it's corresponding Types of Data.
 
 **Configuration Parameters** 
