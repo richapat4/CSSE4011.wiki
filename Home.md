@@ -42,7 +42,7 @@ This KPI measures the ability of the mmW radar system to withstand physical or e
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
 
-The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being a integrated single-chip. The AWR1843 has four receive channels and three transmission channels, along with UART,SPI and I2C capabilities. The board additionally integrates 6 ADC channels, where LVDs interface can be utilised to obtain raw ADC data.  
+The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being a integrated single-chip. The AWR1843 has 4 RF receive channels and 3 RF transmission channels, along with UART,SPI and I2C capabilities. The board additionally integrates 6 ADC channels, where LVDs interface can be utilised to obtain raw ADC data.  
 
 The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to transmit data. 
 
