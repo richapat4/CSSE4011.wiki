@@ -98,10 +98,10 @@ InfluxDB has a uniquely devised query language called FluxQL that will be used f
 <img width="482" alt="flux_example" src="https://user-images.githubusercontent.com/129807530/237015470-638a0b3f-af28-469f-bdcc-1a3994666ab9.PNG">
 
 Since FluxQL does not have a pre-determined data sending rate, it is difficult to approximate the speed with which data will be able to be stored on the cloud. The factors which determine the rate of upload from the cpu include:
-•	Hardware specifications and resources
-•	Network connection
-•	InfluxDB write settings
-•	Data format and size
+* Hardware specifications and resources
+* Network connection
+* InfluxDB write settings
+* Data format and size
 It will be reasonable to assume that InfluxDB will not be able to operate fast enough to keep up with the AWR’s max data rate of 921’600 bits/s. That being said, it has been observed through testing that the sensors aren’t able to transmit information this fast, thus vastly reducing the amount of workload that InfluxDB will have to keep up with. 
 To keep up with Grafana, the CPU must be able to upload to InfluxDB at a rate of 0.2Hz, or once every 5 seconds. For practical purposes, a speed of 3-4Hz will be far more desirable.  
 
