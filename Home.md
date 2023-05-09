@@ -47,7 +47,7 @@ The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being a integrated singl
 The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to transmit data. 
 
 The following implementation shall utilise the AWR1843's UART transmission, which shall be directly interfaced to the PC via a USB-UART bridge.  
-PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of  receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
+PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
 
 
 <img width="602" alt="AWRSensorIntegration" src="https://user-images.githubusercontent.com/88353648/236978088-97c12acf-992f-4533-9676-ed5db39e3753.png">
@@ -59,7 +59,7 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
  The CAN interface is utilized to retrieve Type-length-value (TLV) packets from the UART2 COMS port. 
 
 <img width="241" alt="DataTypes" src="https://user-images.githubusercontent.com/88353648/236980768-b2d65c05-9490-4933-bb70-469efc291ce6.png">
-
+(Reference : https://dev.ti.com/tirex/explore/node?node=A__ADnbI7zK9bSRgZqeAxprvQ__radar_toolbox__1AslXXD__LATEST)
 
 - ***Frame Header***
 	- Contains information on the Total packet length, the number of objects detected, and number of TLVs
