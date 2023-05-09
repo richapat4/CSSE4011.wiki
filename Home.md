@@ -56,11 +56,11 @@ PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protoc
 ### Data Description
 
 **Data Packets** 
- The CAN interface is utilised to retrieve Type-length-value (TLV) packets. From the UART2 Data COMS port. 
- 
-The CAN Interface consists of : 
+ The CAN interface is utilized to retrieve Type-length-value (TLV) packets from the UART2 COMS port. 
+
+
 - ***Frame Header***
-	- Contains information on the Total packet length, the number of objects detected and number of TLVs
+	- Contains information on the Total packet length, the number of objects detected, and number of TLVs
 
 - ***TLV Header***
 	- **Type** - The types of messages within the payload 
@@ -70,11 +70,14 @@ The CAN Interface consists of :
 	- Type 1 MMWDEMO_UART_MSG_DETECTED_POINTS shall be primarily used
 	- Types 2 and 3 (MMWDEMO_UART_MSG_RANGE_PROFILE  and MMWDEMO_OUTPUT_MSG_NOISE_PROFILE) may also be used in this implementation
 
+
+For the number of TLVs and objects detected provided by the Frame Header, a TLV packet is sent, containing data for each of the numbers of objects detected. 
+
+
 ***Type 1 Data Format***
 
 <img width="627" alt="DataDescription" src="https://user-images.githubusercontent.com/88353648/236978065-7b7979e8-faa4-4a9d-816f-08d1afec3a02.png">
 
- For each of the number of objects detected based on the Frame Header a TLV Packet is sent, along with it's corresponding Types of Data.
 
 **Configuration Parameters** 
 - The mmWave SDK 3.5 provides a Command Line Interface, which is used to set configuration parameters for the AWR1843, such as the sensorPosition, the outputsample rate, the length of chirp signals. Along with what data types to request 
