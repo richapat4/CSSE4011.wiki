@@ -82,8 +82,8 @@ For the number of TLVs and objects detected provided by the Frame Header, a TLV 
 
 
 **Configuration Parameters** 
-- The mmWave SDK 3.5 provides a Command Line Interface, which is used to set configuration parameters for the AWR1843, such as the sensorPosition, the outputsample rate, the length of chirp signals. Along with what data types to request 
-
+- The mmWave SDK 3.5 provides a Command Line Interface, which is used to set configuration parameters for the AWR1843, such as the sensor position, the output sample rate, the length of chirp signals, removal of clutter (such as still objects) and clustering of points. Along with what data types to request 
+- These configuration parameters shall be investigated through testing
 - The CLI Interface is accessed through the UART1 COMS Port.
 
 
