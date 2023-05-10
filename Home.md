@@ -19,8 +19,9 @@ Also as elected fearless leader, it is David’s job to enforce team happiness, 
 #### Gabrielle Wehr. 
     Contribution:
 
-Team Photo....
-(image). 
+Team Photo:
+<img width="600" alt="TeamPhoto" src="https://user-images.githubusercontent.com/91168723/237270009-101490c1-09f0-40d2-9f75-2bca4d82d16b.jpg">
+
 
 ## Project and Scenario Description:
 The project aims to develop a system that can accurately detect and track the number of occupants in a room using mmW radar technology. The system will be interfaced with different devices such as ESP32, STM32 Discovery, Jetson Nano/NX, or Linux/windows-based PCs. A system that uses machine learning algorithms will be developed to provide real-time information of indoor room occupancy.
