@@ -22,12 +22,12 @@ Also as elected fearless leader, it is David’s job to enforce team happiness, 
 Team Photo....
 (image). 
 
-## Project and Scenario Description:(e.g. what is the project)
+## Project and Scenario Description:
 The project aims to develop a system that can accurately detect and track the number of occupants in a room using mmW radar technology. The system will be interfaced with different devices such as ESP32, STM32 Discovery, Jetson Nano/NX, or Linux/windows-based PCs. A system that uses machine learning algorithms will be developed to provide real-time information of indoor room occupancy.
 The system will also relay the information back to an online dashboard accessible via a web browser or mobile app. The online dashboard will display the real-time occupancy count, historical data, and other analytics, such as average occupancy, peak occupancy, and occupancy trends. The mmW radar system used in this project is the AWR1843, and the system will be evaluated based on various technical and non-technical KPIs, such as accuracy, latency, scalability, resolution, and durability. 
 
 
-## KPIs: atleast 5 Key Performance Indicators - how is the ’success’ of the project measured?
+## KPIs:
 - Accuracy: 
  This KPI measures how accurately the mmW radar system can detect the number of occupants in the room. The accuracy can be expressed as a percentage of correctly detected occupants or as an error rate.(±5%)
 - Latency / Response time: 
@@ -39,10 +39,13 @@ This KPI measures the ability of the mmW radar system to distinguish between ind
 - Durability: 
 This KPI measures the ability of the mmW radar system to withstand physical or environmental stresses, such as shock, vibration, or temperature variations. A durable system can increase the system's lifespan.
 
-## System Overview 
-* (Hardware Architecture - block diagram of the system, Top-level flow chart of software implementation (mote and PC).
-
+## System Overview:
 <img width="859" alt="SystemOverview" src="https://user-images.githubusercontent.com/88353648/236978099-de78d85f-ccc0-4101-a276-d6d868ebfc9c.png">
+
+<img width="859" alt="SoftwareRadarOverview" src="https://user-images.githubusercontent.com/91168723/237266812-98c73cf1-4618-4ed6-a341-73c5ea3a958d.jpg">
+
+<img width="859" alt="SoftwarePcOverview" src="https://user-images.githubusercontent.com/91168723/237266853-b21224d0-288e-4e99-aef6-e6fd50c63fac.jpg">
+
 
 ## Sensor Integration
 * What sensors are used? What type of data is required? How are the sensors integrated?
