@@ -131,7 +131,9 @@ Lastly, the messaging protocol diagram, along with a visually pleasing graphical
 <img width="443" alt="visual_graphic" src="https://user-images.githubusercontent.com/129807530/237015527-65cfcc75-ac32-42bf-9eca-8bbcb415365f.PNG">
 
 ## Algorithms schemes used
-* e.g. Machine learning approaches
+For this project, the team is aiming to use a DBClustering algorithm in order to predict the amount of humans within a room. This occupancy detection will function by taking the input datapoints from the mmWave, transferring them into clustered groups and outputting an occupancy count from that. 
+
+A similar method is already employed on the AWR1843 firmware, but it is aimed to be done on the software side via ML, which will remove the need for data fusion and save embedded resources.
 
 "You must document your project and evidence of progress
 and final outcomes onto your project wiki"
