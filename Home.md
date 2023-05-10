@@ -19,7 +19,7 @@ Also as elected fearless leader, it is David’s job to enforce team happiness, 
 #### Gabrielle Wehr. 
     Contribution:
 
-Team Photo:
+Team Photo:  
 <img width="600" alt="TeamPhoto" src="https://user-images.githubusercontent.com/91168723/237270009-101490c1-09f0-40d2-9f75-2bca4d82d16b.jpg">
 
 
