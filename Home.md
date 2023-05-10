@@ -42,7 +42,7 @@ This KPI measures the ability of the mmW radar system to withstand physical or e
 ## System Overview:
 <img width="859" alt="SystemOverview" src="https://user-images.githubusercontent.com/88353648/236978099-de78d85f-ccc0-4101-a276-d6d868ebfc9c.png">
 
-<img width="450" alt="SoftwareRadarOverview" src="https://user-images.githubusercontent.com/91168723/237266812-98c73cf1-4618-4ed6-a341-73c5ea3a958d.jpg">
+<img width="550" alt="SoftwareRadarOverview" src="https://user-images.githubusercontent.com/91168723/237266812-98c73cf1-4618-4ed6-a341-73c5ea3a958d.jpg">
 
 <img width="300" alt="SoftwarePcOverview" src="https://user-images.githubusercontent.com/91168723/237266853-b21224d0-288e-4e99-aef6-e6fd50c63fac.jpg">
 
