@@ -56,15 +56,12 @@ This KPI measures the ability of the mmW radar system to withstand physical or e
 
 
 ## Sensor Integration
-* What sensors are used? What type of data is required? How are the sensors integrated?
-
 The AWR1843BOOST is a 77GHz mmWave sensor. With AWR1843 being a integrated single-chip. The AWR1843 has 4 RF receive channels and 3 RF transmission channels, along with UART,SPI and I2C capabilities. The board additionally integrates 6 ADC channels, where LVDs interface can be utilised to obtain raw ADC data.  
 
 The AWR1843 utilises a Controller Area Network interface (CAN) Bus interface, to transmit data. 
 
 The following implementation shall utilise the AWR1843's UART transmission, which shall be directly interfaced to the PC via a USB-UART bridge.  
 PC shall then communicate to the Web Server hosted on InfluxDB via FLuxQL protocols. Additionally, the number of receiver/ transmission channels can be configured where the 4/3 configuration shall be used for this project.
-
 
 <img width="602" alt="AWRSensorIntegration" src="https://user-images.githubusercontent.com/88353648/236978088-97c12acf-992f-4533-9676-ed5db39e3753.png">
 
@@ -141,9 +138,3 @@ Lastly, the messaging protocol diagram, along with a visually pleasing graphical
 For this project, the team is aiming to use a DBClustering algorithm in order to predict the amount of humans within a room. This occupancy detection will function by taking the input datapoints from the mmWave, transferring them into clustered groups and outputting an occupancy count from that. 
 
 A similar method is already employed on the AWR1843 firmware, but it is aimed to be done on the software side via ML, which will remove the need for data fusion and save embedded resources.
-
-"You must document your project and evidence of progress
-and final outcomes onto your project wiki"
-
-## Equipment
-* equipment used
