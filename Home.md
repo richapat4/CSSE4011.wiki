@@ -42,7 +42,7 @@ The system will also relay the information back to an online dashboard accessibl
  This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with less latency than dashboard).
 
 - Resolution: 
-This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments.
+This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments (with the room size of 5m x 5m or smaller).
 
 - Durability: 
 This KPI measures the ability of the mmW radar system to withstand physical or environmental stresses, such as shock, vibration, or temperature variations. A durable system can increase the system's lifespan.
