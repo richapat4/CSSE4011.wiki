@@ -29,14 +29,21 @@ The system will also relay the information back to an online dashboard accessibl
 
 
 ## KPIs:
-- Accuracy: 
- This KPI measures how accurately the mmW radar system can detect the number of occupants in the room. The accuracy can be expressed as a percentage of correctly detected occupants or as an error rate.(±5%)
-- Latency / Response time: 
- This KPI measures the time it takes for the mmW radar system to detect occupancy and relay the information to the online dashboard. A lower latency is desirable to provide real-time monitoring of room occupancy.
-- Scalability: 
- This KPI measures the time it takes for the mmW radar system to detect occupancy and relay the information to the online dashboard. A lower latency is desirable to provide real-time monitoring of room occupancy.
+- Latency - mmW Rader: 
+ This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with mmW radar sampling rate of 0.5/s).
+
+- Latency - Web dashboard: 
+ This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update time of 2 seconds. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
+
+- Accuracy - Local GUI: 
+ This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with a precision of ±5%.
+
+- Latency - Local GUI: 
+ This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with less latency than dashboard).
+
 - Resolution: 
 This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments.
+
 - Durability: 
 This KPI measures the ability of the mmW radar system to withstand physical or environmental stresses, such as shock, vibration, or temperature variations. A durable system can increase the system's lifespan.
 
