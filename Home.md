@@ -3,7 +3,7 @@
 
 ### Team Members
 #### Richa Patel. 
-    Contribution:  
+My roles involve assisting with tuning and interfacing of the AWR1843BOOST module. This involves retrieving the UART data and verifying the outputsm Along with fine tuning configuration parameters to retrieve the highest resolution outputs. Assisting in developing a real time DBSCAN clustering algorithm and integration with the local PC viewer.
 
 #### David Gaul. 
     
