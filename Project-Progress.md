@@ -14,25 +14,10 @@ https://www.ti.com/lit/an/swra553a/swra553a.pdf?ts=1683612950390&ref_url=https%2
 		- Increase the number of chirps per frame (200 ish could be good )
 - Angular Resolution 
 	- Improved using multiple receivers 
-- ![[Pasted image 20230510090100.png|500]]
-
-
-- ![[Pasted image 20230510090155.png|500]]
-
-
-![[Pasted image 20230510090251.png|500]]
-
-
-
-![[Pasted image 20230510091146.png|500]]
-![[Pasted image 20230510092804.png|500]]
 
 
 **Area Scanner Chirp Configurations**
-https://www.ti.com/lit/ug/tiduei1c/tiduei1c.pdf?ts=1683674448497&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253D3d%2Bpoint%2Bcloud%2Bmmwave%2526nr%253D1396
-
-
-![[Pasted image 20230510104313.png|500]]
+https://www.ti.com/lit/ug/tiduei1c/tiduei1c.pdf?ts=1683674448497&ref_url=https%253A%252F%252Fwww.ti.com%252Fsitesearch%252Fen-us%252Fdocs%252Funiversalsearch.tsp%253FlangPref%253Den-US%2526searchTerm%253D3d%2Bpoint%2Bcloud%2Bmmwave%2526nr%253D1396]]
 
 **Area Scanner Additional Info**
 Range of 0 m to 10 m 
@@ -41,22 +26,10 @@ Range of 0 m to 10 m
 -CFAR 
 - Constant false alarm rate (CFAR) detection refers to **a common form of adaptive algorithm used in radar systems to detect target returns against a background of noise, clutter and interference**.
 
-
-**Common Chirp Configurations**
-
-![[Pasted image 20230510102302.png|400]]
-
-
 **Cloud point detection Results and Parameters**
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512341/
 
-![[Pasted image 20230510103908.png|400]]
-
-![[Pasted image 20230510103852.png|400]]
-
-
-![[Pasted image 20230510103828.png|400]]
 (High Sweep Bandwidth = good range resolution )
 
 
@@ -69,29 +42,26 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512341/
 the two large clusters are two individuals one person sitting and the other standing 
 The other data must be noise??
 
-![[Pasted image 20230510232843.png|400]]
+<img width="293" alt="imagetest1" src="https://github.com/richapat4/CSSE4011/assets/88353648/2a0c6c66-dece-4697-a37d-b27b86e2cdb8">
 
 - Two people a meter distance apart
 - SNR to 20db -> this improved results 
-![[Pasted image 20230510230353.png|400]]
-
+<img width="547" alt="imageTest2" src="https://github.com/richapat4/CSSE4011/assets/88353648/f2841ccc-8412-4651-a474-8005c8c86e01">
 
 - Taken with two people in about a meter distance apart
 - (100 samples of data were taken for this test for 5 seconds) 
 - Produced this result for two people in room -> plot range is automatic
 
-![[Pasted image 20230510230608.png|400]]
-
+<img width="287" alt="imageTest3" src="https://github.com/richapat4/CSSE4011/assets/88353648/72eedc1e-393c-46db-bf10-b35b9af57768">
 
 - Taken with person standing 4 metres away , can see noise again ramps up 
-
-![[Pasted image 20230510233312.png|400]]
+<img width="277" alt="imageTest4" src="https://github.com/richapat4/CSSE4011/assets/88353648/6f2e712d-04f7-43f9-8c80-382f676641cb">
 
 **Config File**
 Config File to achieve this (cFar changed to 20dB)
 - 192 chirps per frame
 - Chirp sample rate 112 
-![[Pasted image 20230510231232.png|400]]
+<img width="291" alt="imageTest5" src="https://github.com/richapat4/CSSE4011/assets/88353648/3de22cfe-3923-476d-9109-a22db94a72b0">
 
 
 ``` % ***************************************************************
