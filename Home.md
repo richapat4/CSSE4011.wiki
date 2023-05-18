@@ -17,7 +17,7 @@ Also as elected fearless leader, it is David’s job to enforce team happiness, 
     Contribution:
 
 #### Gabrielle Wehr. 
-    Contribution:
+My responsibilities included researching and providing assistance with the configuration parameters of the Radar, working with Haemin to set up the local PC viewer of the real-time output of the room occupancy, and helping with setting up a Kalman filter. The GUI involved plotting the detected points, colour-distinguishing between the identified clusters and displaying centre-points and a bounding box around the clusters.
 
 Team Photo:  
 <img width="600" alt="TeamPhoto" src="https://user-images.githubusercontent.com/91168723/237270009-101490c1-09f0-40d2-9f75-2bca4d82d16b.jpg">
