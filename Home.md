@@ -44,9 +44,6 @@ The system will also relay the information back to an online dashboard accessibl
 - Resolution: 
 This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments (with the room size of 5m x 5m or smaller).
 
-- Durability: 
-This KPI measures the ability of the mmW radar system to withstand physical or environmental stresses, such as shock, vibration, or temperature variations. A durable system can increase the system's lifespan.
-
 ## System Overview:
 <img width="859" alt="SystemOverview" src="https://user-images.githubusercontent.com/88353648/236978099-de78d85f-ccc0-4101-a276-d6d868ebfc9c.png">
 
