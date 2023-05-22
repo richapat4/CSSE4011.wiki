@@ -133,11 +133,11 @@ X, Y, Z, Velocity
 - Currently, the update rate is quite slow as a sample of data is being taken every second
 
 
-![Data_1](https://github.com/richapat4/CSSE4011/assets/88353648/2a0c9509-db0c-4182-8f37-b0379639c117)
-![Data_2](https://github.com/richapat4/CSSE4011/assets/88353648/f23d5ca7-14aa-4adf-9a99-ffd0f34119d8)
-![Data_3](https://github.com/richapat4/CSSE4011/assets/88353648/7529d230-3c54-4dbe-a1f9-5c7d3b1c1eef)
-![Data_4](https://github.com/richapat4/CSSE4011/assets/88353648/13877fec-e741-44c0-8bbd-7b5834f2703e)
-![Data_5](https://github.com/richapat4/CSSE4011/assets/88353648/06c9d126-95c5-4fb4-9289-053d1aedc020)
+![Data_1|200](https://github.com/richapat4/CSSE4011/assets/88353648/2a0c9509-db0c-4182-8f37-b0379639c117)
+![Data_2|200](https://github.com/richapat4/CSSE4011/assets/88353648/f23d5ca7-14aa-4adf-9a99-ffd0f34119d8)
+![Data_3|200](https://github.com/richapat4/CSSE4011/assets/88353648/7529d230-3c54-4dbe-a1f9-5c7d3b1c1eef)
+![Data_4|200](https://github.com/richapat4/CSSE4011/assets/88353648/13877fec-e741-44c0-8bbd-7b5834f2703e)
+![Data_5|200](https://github.com/richapat4/CSSE4011/assets/88353648/06c9d126-95c5-4fb4-9289-053d1aedc020)
 
 
 
@@ -192,7 +192,9 @@ X, Y, Z, Velocity
 ```
 
 ### Results 
-![346159370_634496335403674_1947489177961525784_n](https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95)
+
+![346134480_952654945887650_2692149346423689242_n](https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c)
+
 
 
 
@@ -304,6 +306,6 @@ data = testData.copy()
 Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smoothing effect of the Gaussian Kernel.  
 
 ## Final outcomes
-![346134480_952654945887650_2692149346423689242_n](https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c)
+![346159370_634496335403674_1947489177961525784_n](https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95)
 
 ...
