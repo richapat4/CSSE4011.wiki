@@ -132,7 +132,14 @@ X, Y, Z, Velocity
 - The DBSCAN algorithm is successful in identifying cluster points with a minimum of 20 samples and an epsilon of 0.5. Further, tuning will be required
 - Currently, the update rate is quite slow as a sample of data is being taken every second
 
-\\Images 
+
+![Data_1](https://github.com/richapat4/CSSE4011/assets/88353648/2a0c9509-db0c-4182-8f37-b0379639c117)
+![Data_2](https://github.com/richapat4/CSSE4011/assets/88353648/f23d5ca7-14aa-4adf-9a99-ffd0f34119d8)
+![Data_3](https://github.com/richapat4/CSSE4011/assets/88353648/7529d230-3c54-4dbe-a1f9-5c7d3b1c1eef)
+![Data_4](https://github.com/richapat4/CSSE4011/assets/88353648/13877fec-e741-44c0-8bbd-7b5834f2703e)
+![Data_5](https://github.com/richapat4/CSSE4011/assets/88353648/06c9d126-95c5-4fb4-9289-053d1aedc020)
+
+
 
 
 ## May 17th 
@@ -185,8 +192,8 @@ X, Y, Z, Velocity
 ```
 
 ### Results 
+![346159370_634496335403674_1947489177961525784_n](https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95)
 
-\\Images 
 
 
 ## May 18th 
@@ -194,29 +201,109 @@ X, Y, Z, Velocity
 - It was devised to potentially remove noise points and provide a smooth tracking of the object a Kalman filter could be implemented by taking in the Centre Cluster point. 
 - The Kalman Filter would be implemented using the constant velocity model, using x,y, and z displacement values to provide an accurate state prediction of the next state of the object. 
 
-\\Image of Kalman Model 
+
+<img width="625" alt="KalmanFilter ARg" src="https://github.com/richapat4/CSSE4011/assets/88353648/02729c3b-768a-46ad-8b5a-ee37a70a7370">
+
 
 ``` 
+import numpy as np
+from filterpy.kalman import KalmanFilter
+import matplotlib.pyplot as plt
 
+f = KalmanFilter(6, 3) 
+
+f.x = np.array([0., 0., 0., 0., 0., 0.]) # STATE Vector x, y, z, 
+
+# state matrix based on equations of motion for x,y,z
+
+# A = np.array([[1, 0, 0, dt, 0, 0],
+#               [0, 1, 0, 0, dt, 0],
+#               [0, 0, 1, 0, 0, dt],
+#               [0, 0, 0, 1, 0, 0],
+#               [0, 0, 0, 0, 1, 0],
+#               [0, 0, 0, 0, 0, 1]])
+
+f.F = np.asarray(
+    [
+        [1., 0., 0., 1., 0., 0.],
+        [0., 1., 0., 0., 1., 0.],
+        [0., 0., 1., 0., 0., 1.],
+        [0., 0., 0., 1., 0., 0.],
+        [0., 0., 0., 0., 1., 0.],
+        [0., 0., 0., 0., 0., 1.]
+    ]
+)
+
+#x,y,z position outputs
+f.H = np.array([
+    [1., 0., 0., 0., 0., 0.],
+    [0., 1., 0., 0., 0., 0.],
+    [0., 0., 1., 0., 0., 0.]
+])
+
+f.R = 5 * np.eye(3) #
 
 ``` 
 
 
 ## Gaussian 2D Kernel 
+- An additional method was explored using a Gaussian Kernel
 - A 2-dimensional Gaussian Kernel was also constructed in order to 
+-  The scipy.ndimage  gaussian_filter library was used as it's a multi-dimensional filter that takes 1D convolutions for each axis. 
+- Here we apply a the Gaussian Kernel before parsing this into the DBSCAN algorithm 
 
+``` 
+data = testData.copy()
+            data = data.dropna()
+            x = data['X']
+            y = data['Y']
+            data = np.vstack((x, y))
 
+            smoothed_data = gaussian_filter(data, sigma=SIGMA)
+
+            x = smoothed_data[0,:]
+            y = smoothed_data[1,:]
+
+            smoothed_data = pd.DataFrame({'X': x, 'Y': y})
+
+            # Create a db clustering algorithm
+            db = DBSCAN(eps=EPSILON, min_samples=MIN_SAMPLES).fit(smoothed_data)
+            labels = db.labels_ 
+
+``` 
 
 ## May 20th
-- It was evaluated that the update rate was in fact introducing more unnecessary noise as storing previous points would result in 
+- It was evaluated that the update rate was in fact introducing more unnecessary noise as storing previous points would result in in accurate tracking of targets. 
+- As a result a data queue was implemented of size 10 that parsed in an updating data frame with the number of detected objects.
 
+
+``` 
+                    for objectNum in range(numDetectedObj):
+                        # entry = {}
+                        
+                        # Read the data for each object
+                        x[objectNum] = self.byte_buffer[idX:idX + 4].view(dtype=np.float32)
+                        idX += 4
+                        y[objectNum] = self.byte_buffer[idX:idX + 4].view(dtype=np.float32)
+                        idX += 4
+                        z[objectNum] = self.byte_buffer[idX:idX + 4].view(dtype=np.float32)
+                        idX += 4
+                        velocity[objectNum] = self.byte_buffer[idX:idX + 4].view(dtype=np.float32)
+                        idX += 4
+                
+                    # Store the data in the detObj dictionary
+                    detObj = {"numObj": numDetectedObj, "x": x, "y": y, "z": z, "velocity":velocity}
+                    
+                    self.testData = pd.DataFrame({"X":x, "Y":y , "Z":z , "Velocity": velocity})
+                    self.dataQueue.put(self.testData)
+```
 
 ## May 22nd 
+- The final algorithm's utilised were the DBSCAN Algorithm and the Gaussian Kernel filter where a radius variable was introduced. The radius variable controls the size of the Gaussian Kernel based on this equation.  
 
-
-
-
-
+Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smoothing effect of the Gaussian Kernel.  
 
 ## Final outcomes
+![346134480_952654945887650_2692149346423689242_n](https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c)
+
 ...
