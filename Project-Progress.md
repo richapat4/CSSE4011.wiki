@@ -3,13 +3,13 @@
 ### May 10th 
 ####  Research notes on Radar 
 https://www.ti.com/lit/an/swra553a/swra553a.pdf?ts=1683612950390&ref_url=https%253A%252F%252Fwww.google.com%252F
-- FMWC Radar sensors (Frequency Modulated Continuous Wave) -> Range Requirment, Range resolution, max veloicuty requirement, sensor field of view
+- FMWC Radar sensors (Frequency Modulated Continuous Wave) -> Range Requirement, Range resolution, max velocity requirement, sensor field of view
 - TX signal is a tone with its frequency changing linearly with time. The sweep in frequency is a chirp. (A set of chirps is a Frame)
 - Parameters for a chirp frame -> frequency slope, bandwidth
 - Maximum range 
 	- Modifying the slope of the transmitted chirp changes the Maximum bandwidth 
 -  Range resolution :
-	- Modifying the Sweep of the bandwidth of the chirp (helps detecting close objects)
+	- Modifying the Sweep of the bandwidth of the chirp (helps to detect close objects)
 	-Velocity resolution 
 		- Increase the number of chirps per frame (200 ish could be good )
 - Angular Resolution 
@@ -21,10 +21,10 @@ https://www.ti.com/lit/ug/tiduei1c/tiduei1c.pdf?ts=1683674448497&ref_url=https%2
 
 **Area Scanner Additional Info**
 Range of 0 m to 10 m 
-- An azimuthfield of view (FOV) up to 120° if using the IWR6843ISK –
+- An azimuth field of view (FOV) up to 120° if using the IWR6843ISK –
 - A 130° FOV in both azimuth and elevation if using the IWR6843AOP (FoV) means these parameters 
 -CFAR 
-- Constant false alarm rate (CFAR) detection refers to **a common form of adaptive algorithm used in radar systems to detect target returns against a background of noise, clutter and interference**.
+- Constant false alarm rate (CFAR) detection refers to **a common form of the adaptive algorithm used in radar systems to detect target returns against a background of noise, clutter, and interference**.
 
 **Cloud point detection Results and Parameters**
 
@@ -36,9 +36,9 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512341/
 ## Testing 
 ### Initial Stages 
 
-3d Scatter plot with 5 second sample time for point clouds , 
+3d Scatter plot with 5 second sample time for point clouds, 
 the two large clusters are two individuals one person sitting and the other standing 
-The other data must be noise??
+The other data must be noise
 
 <img width="293" alt="imagetest1" src="https://github.com/richapat4/CSSE4011/assets/88353648/2a0c6c66-dece-4697-a37d-b27b86e2cdb8">
 
@@ -48,11 +48,11 @@ The other data must be noise??
 
 - Taken with two people in about a meter distance apart
 - (100 samples of data were taken for this test for 5 seconds) 
-- Produced this result for two people in room -> plot range is automatic
+- Produced this result for two people in a room -> plot range is automatic
 
 <img width="287" alt="imageTest3" src="https://github.com/richapat4/CSSE4011/assets/88353648/72eedc1e-393c-46db-bf10-b35b9af57768">
 
-- Taken with person standing 4 metres away , can see noise again ramps up 
+- Taken with a person standing 4 meters away, can see noise again ramps up 
 <img width="277" alt="imageTest4" src="https://github.com/richapat4/CSSE4011/assets/88353648/6f2e712d-04f7-43f9-8c80-382f676641cb">
 
 **Config File**
@@ -194,10 +194,7 @@ X, Y, Z, Velocity
 
 ### Results 
 
-![346134480_952654945887650_2692149346423689242_n](https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c)
-
-
-
+<img src="https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02" width="200">
 
 ## May 18th 
 ### Kalman Filter 
@@ -307,6 +304,6 @@ data = testData.copy()
 Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smoothing effect of the Gaussian Kernel.  
 
 ## Final outcomes
-![346159370_634496335403674_1947489177961525784_n](https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95)
 
+<img src="https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f9" width="200">
 ...
