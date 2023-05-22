@@ -29,20 +29,26 @@ The system will also relay the information back to an online dashboard accessibl
 
 
 ## KPIs:
+- Occupancy - Based on activity
+The scope of this project will include predicting the occupancy count of a room based on the human activity that is present. That is to say, the mmWave is being used as a movement detector and will be applied to humans in motion.
+
 - Latency - mmW Rader: 
  This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with mmW radar sampling rate of 0.5/s).
 
 - Latency - Web dashboard: 
- This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update time of 2 seconds. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
+ This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update rate of 1Hz. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
 
 - Accuracy - Local GUI: 
- This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with a precision of ±5%.
+ This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with 70% accuracy.
 
 - Latency - Local GUI: 
- This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with less latency than dashboard).
+ This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy. The final product should have a latency of at most 1Hz.
+
+- Display - Local GUI:
+ The GUI should be able to display the cluster points representing every human. Furthermore, these cluster points will be bounded by boxes denoting the total space each occupant takes up. Finally, the GUI should show the occupancy count.
 
 - Resolution: 
-This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments (with the room size of 5m x 5m or smaller).
+This KPI measures the ability of the mmW radar system to distinguish between individual occupants and objects in the room. A system with higher resolution can provide more accurate occupancy detection, especially in crowded or complex environments (with the room size of 5m x 5m or smaller). The aim of this project will be for the system to distinguish between occupants with a minimum distance of 1m between them.
 
 ## System Overview:
 <img width="859" alt="SystemOverview" src="https://user-images.githubusercontent.com/88353648/236978099-de78d85f-ccc0-4101-a276-d6d868ebfc9c.png">
