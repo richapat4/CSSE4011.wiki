@@ -63,17 +63,21 @@ Config File to achieve this (cFar changed to 20dB)
 
 
 
-## May 11th 
+## May 12th 
 
 ### DBSCAN Clustering Algorithm 
 
-- DB Clustering was implemented using the sklearn DBSCAN library
+- Density Based Clustering was implemented using the sklearn DBSCAN library
+- This is because it provides the clustered values and conducts a level of filtering 
+- The cluster values can then be averaged to provide the centre point of the clusters
+
+### Initial Testing
 - Data was stored in a CSV, which sampled point cloud data every second 
 - This was conducted as a live updating GUI was still within the prototyping stages
 
 ### Configuration File Changes 
 - The Configuration file was changed to remove 'Peak Range Grouping' which clustered neighboring points into a single point. 
-This results in less sample points for the DBSCAN algorithm. 
+This results in fewer sample points for the DBSCAN algorithm. 
 ```
  for i in range(1,MAX_CSVS,1):
         print("iterating over csv {0}".format(i))
@@ -98,7 +102,7 @@ This results in less sample points for the DBSCAN algorithm.
 
         for cluster_label in range(n_clusters_):
 
-            # Iterate through, assign each point to a cluster and find the centre point of each
+            # Iterate through, assign each point to a cluster and find the center point of each
             cluster_points = data[labels == cluster_label]
             center_point = np.mean(cluster_points, axis=0)
             center_points.append(center_point)
@@ -124,7 +128,91 @@ X, Y, Z, Velocity
 15,0.6757444143295288,0.8325138688087463,-0.13879576325416565,0.075783573091
 ```
 
-## Output 
+### Results 
+- The DBSCAN algorithm is successful in identifying cluster points with a minimum of 20 samples and an epsilon of 0.5. Further, tuning will be required
+- Currently, the update rate is quite slow as a sample of data is being taken every second
+
+\\Images 
+
+
+## May 17th 
+
+### Real-time Plot
+- A Real-time plot of cluster centers was integrated with the DB scan algorithm and 3D bounding boxes 
+- The real-time plot was achieved using the mathFuncAnimate. 
+
+### Issues 
+- The real-time plot currently only plots the last cluster value and requires modifications in order to show values for all clusters. 
+
+``` 
+    def thread_plot(self,frame):
+
+        # while(1)
+        separated_clusters = self.controller.separated_clusters
+        centre_points = self.controller.cluster_points
+
+        if separated_clusters is not None and centre_points is not None:
+            
+            print(separated_clusters)
+            
+            #### Do all the plotting
+            for cluster in separated_clusters:
+                df = cluster.drop(cluster.index[0])
+
+                x = df['X'].values
+                y = df['Y'].values
+                z = df['Z'].values
+
+                data = np.vstack([x, y, z])
+                # print(data)
+
+                xmin, xmax, ymin, ymax, zmin, zmax = np.min(data[0, :]), np.max(data[0, :]), np.min(
+                    data[1, :]), np.max(data[1, :]), np.min(data[2, :]), np.max(
+                    data[2, :])
+
+                self.scatter._offsets3D(data[0, :], data[1, :], data[2, :], label="centered data")
+
+                self.draw3DRectangle(xmin, ymin, zmin, xmax, ymax, zmax):
+
+                # self.draw3DRectangle(xmin, ymin, zmin, xmax, ymax, zmax)
+                self.ax.set_title("Frame{}".format(frame))
+
+        return self.scatter
+
+    def animate(self):
+        ani = animation.FuncAnimation(self.fig,self.thread_plot, interval = 1000, cache_frame_data=False)
+        plt.show()
+```
+
+### Results 
+
+\\Images 
+
+
+## May 18th 
+### Kalman Filter 
+- It was devised to potentially remove noise points and provide a smooth tracking of the object a Kalman filter could be implemented by taking in the Centre Cluster point. 
+- The Kalman Filter would be implemented using the constant velocity model, using x,y, and z displacement values to provide an accurate state prediction of the next state of the object. 
+
+\\Image of Kalman Model 
+
+``` 
+
+
+``` 
+
+
+## Gaussian 2D Kernel 
+- A 2-dimensional Gaussian Kernel was also constructed in order to 
+
+
+
+## May 20th
+- It was evaluated that the update rate was in fact introducing more unnecessary noise as storing previous points would result in 
+
+
+## May 22nd 
+
 
 
 
