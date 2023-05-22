@@ -34,8 +34,6 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8512341/
 
 
 ## Testing 
-
-### May 10th 
 ### Initial Stages 
 
 3d Scatter plot with 5 second sample time for point clouds , 
@@ -64,109 +62,71 @@ Config File to achieve this (cFar changed to 20dB)
 <img width="291" alt="imageTest5" src="https://github.com/richapat4/CSSE4011/assets/88353648/3de22cfe-3923-476d-9109-a22db94a72b0">
 
 
-``` % ***************************************************************
 
-% Created for SDK ver:03.05
+### May 11th 
 
-% Created using Visualizer ver:3.6.0.0
+## DBSCAN Clustering Algorithm 
 
-% Frequency:77
+- DB Clustering was implemented using the sklearn DBSCAN library
+- Data was stored in a CSV, which sampled point cloud data every second 
+- This was conducted as a live updating GUI was still within the prototyping stages
 
-% Platform:xWR18xx
+## Configuration File Changes 
+- The Configuration file was changed to remove 'Peak Range Grouping' which clustered neighboring points into a single point. 
+This results in less sample points for the DBSCAN algorithm. 
+```
+ for i in range(1,MAX_CSVS,1):
+        print("iterating over csv {0}".format(i))
 
-% Scene Classifier:best_vel_res
+        df = pd.read_csv('Data_{}.csv'.format(i))
+        df = df.drop(df.index[0])
+        
+        # Scale the data over a standard distribution
+        X = StandardScaler().fit_transform(df)
 
-% Azimuth Resolution(deg):15 + Elevation
+        # Take the x, y, z columns
+        data = df.loc[:,'X':'Z']
 
-% Range Resolution(m):0.125
+        # Create a db clustering algorithm
+        db = DBSCAN(eps=0.8, min_samples=20).fit(data)
+        labels = db.labels_ 
 
-% Maximum unambiguous Range(m):11.2
+        # What shape is the dictionary in that allows it to be accessed this way?
+        n_clusters_ = len(set(labels)) - (1 if -1 in labels else 0)
+        n_noise_ = list(labels).count(-1)
+        center_points = []
 
-% Maximum Radial Velocity(m/s):1.28
+        for cluster_label in range(n_clusters_):
 
-% Radial velocity resolution(m/s):0.04
+            # Iterate through, assign each point to a cluster and find the centre point of each
+            cluster_points = data[labels == cluster_label]
+            center_point = np.mean(cluster_points, axis=0)
+            center_points.append(center_point)
+```
+**Example CSV input for 1-second input** 
+```
+X, Y, Z, Velocity
+0,0.0,0.0,0.0,2.0
+1,0.44500240683555603,0.8239845633506775,0.15577495098114014,0.07578357309103012
+2,0.8710510730743408,3.8761937618255615,0.26888519525527954,-0.606268584728241
+3,0.7268372774124146,3.8030033111572266,0.1893661767244339,-0.5304850339889526
+4,0.6798648238182068,0.4353370666503906,-0.32490071654319763,-0.45470142364501953
+5,1.1405247449874878,4.404608726501465,0.33372390270233154,-0.3789178729057312
+6,1.1141542196273804,4.293895721435547,0.42726069688796997,-0.22735071182250977
+7,0.5043360590934753,0.8038733601570129,0.02600623294711113,-0.07578357309103012
+8,0.44500240683555603,0.8379519581794739,0.03244999051094055,0.07578357309103012
+9,0.7095316648483276,0.7950148582458496,-0.18300358951091766,0.07578357309103012
+10,0.6386609077453613,0.37375327944755554,-0.3474247455596924,-0.5304850339889526
+11,1.127339482307434,4.360456943511963,0.22322025895118713,-0.3789178729057312
+12,1.5500917434692383,4.226063251495361,0.26816654205322266,-0.22735071182250977
+13,0.4746692478656769,0.8214017748832703,0.035096120089292526,-0.07578357309103012
+14,0.43264123797416687,0.8078084588050842,0.11016764491796494,0.07578357309103012
+15,0.6757444143295288,0.8325138688087463,-0.13879576325416565,0.075783573091
+```
 
-% Frame Duration(msec):100
+## Output 
 
-% RF calibration data:None
 
-% Range Detection Threshold (dB):15
-
-% Doppler Detection Threshold (dB):15
-
-% Range Peak Grouping:enabled
-
-% Doppler Peak Grouping:enabled
-
-% Static clutter removal:disabled
-
-% Angle of Arrival FoV: Full FoV
-
-% Range FoV: Full FoV
-
-% Doppler FoV: Full FoV
-
-% ***************************************************************
-
-sensorStop
-
-flushCfg
-
-dfeDataOutputMode 1
-
-channelCfg 15 7 0
-
-adcCfg 2 1
-
-adcbufCfg -1 0 1 1 1
-
-profileCfg 0 77 240 7 20 0 0 100 1 112 9333 0 0 30
-
-chirpCfg 0 0 0 0 0 0 0 1
-
-chirpCfg 1 1 0 0 0 0 0 4
-
-chirpCfg 2 2 0 0 0 0 0 2
-
-frameCfg 0 2 64 0 100 1 0
-
-lowPower 0 0
-
-guiMonitor -1 1 1 0 0 0 1
-
-cfarCfg -1 0 2 8 4 3 0 20 1
-
-cfarCfg -1 1 0 8 4 4 1 20 1
-
-multiObjBeamForming -1 1 0.5
-
-clutterRemoval -1 1
-
-calibDcRangeSig -1 0 -5 8 256
-
-extendedMaxVelocity -1 0
-
-lvdsStreamCfg -1 0 0 0
-
-compRangeBiasAndRxChanPhase 0.0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0 1 0
-
-measureRangeBiasAndRxChanPhase 0 1.5 0.2
-
-CQRxSatMonitor 0 3 4 35 0
-
-CQSigImgMonitor 0 55 4
-
-analogMonitor 0 0
-
-aoaFovCfg -1 -90 90 -90 90
-
-cfarFovCfg -1 0 0 11.19
-
-cfarFovCfg -1 1 -1.24 1.24
-
-calibData 0 0 0
-
-sensorStart ```
 
 
 
