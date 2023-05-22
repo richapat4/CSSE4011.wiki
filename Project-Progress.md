@@ -44,7 +44,7 @@ The other data must be noise??
 
 - Two people a meter distance apart
 - SNR to 20db -> this improved results 
-<img width="547" alt="imageTest2" src="https://github.com/richapat4/CSSE4011/assets/88353648/f2841ccc-8412-4651-a474-8005c8c86e01">
+<img width="400" alt="imageTest2" src="https://github.com/richapat4/CSSE4011/assets/88353648/f2841ccc-8412-4651-a474-8005c8c86e01">
 
 - Taken with two people in about a meter distance apart
 - (100 samples of data were taken for this test for 5 seconds) 
