@@ -193,7 +193,7 @@ X, Y, Z, Velocity
 ```
 
 ### Results 
-<img src="https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c" width="300">
+<img src="https://github.com/richapat4/CSSE4011/assets/88353648/fbde8131-4ae4-48ef-881c-ab5c6f95c02c" width="400">
 
 ## May 18th 
 ### Kalman Filter 
@@ -201,7 +201,7 @@ X, Y, Z, Velocity
 - The Kalman Filter would be implemented using the constant velocity model, using x,y, and z displacement values to provide an accurate state prediction of the next state of the object. 
 
 
-<img width="200" alt="KalmanFilter ARg" src="https://github.com/richapat4/CSSE4011/assets/88353648/02729c3b-768a-46ad-8b5a-ee37a70a7370">
+<img width="300" alt="KalmanFilter ARg" src="https://github.com/richapat4/CSSE4011/assets/88353648/02729c3b-768a-46ad-8b5a-ee37a70a7370">
 
 
 ``` 
@@ -303,5 +303,5 @@ data = testData.copy()
 Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smoothing effect of the Gaussian Kernel.  
 
 ## Final outcomes
-<img src="https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95" width="300">
+<img src="https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95" width="400">
 ...
