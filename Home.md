@@ -14,7 +14,7 @@ Also as elected fearless leader, it is David’s job to enforce team happiness, 
 
 
 #### Haemin Kim. 
-    Contribution:
+I am responsible for developing the local GUI on the PC that displays the current room occupancy count and provides visual representation of the detected human's location, working with Gabrielle. 
 
 #### Gabrielle Wehr. 
 My responsibilities included researching and providing assistance with the configuration parameters of the Radar, working with Haemin to set up the local PC viewer of the real-time output of the room occupancy, and helping with setting up a Kalman filter. The GUI involved plotting the detected points, colour-distinguishing between the identified clusters and displaying centre-points and a bounding box around the clusters.
