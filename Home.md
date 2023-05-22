@@ -30,19 +30,19 @@ The system will also relay the information back to an online dashboard accessibl
 
 ## KPIs:
 - Occupancy - Based on activity
-The scope of this project will include predicting the occupancy count of a room based on the human activity that is present. That is to say, the mmWave is being used as a movement detector and will be applied to humans in motion.
+The scope of this project will include predicting the occupancy count of a room based on the human activity that is present. This includes walking, jumping, hand gestures and handstands.
 
 - Latency - mmW Rader: 
- This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with mmW radar sampling rate of 0.5/s).
+ This KPI measures the time it takes for the mmW radar system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy (with mmW radar sampling rate < 2Hz).
 
 - Latency - Web dashboard: 
  This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update rate of 1Hz. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
 
 - Accuracy - Local GUI: 
- This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with 70% accuracy.
+ This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with at least 70% accuracy. Methods of particle filtering and unsupervised learning should be employed to achieve this.
 
 - Latency - Local GUI: 
- This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy. The final product should have a latency of at most 1Hz.
+ This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy. The final product should have a latency of < 1Hz.
 
 - Display - Local GUI:
  The GUI should be able to display the cluster points representing every human. Furthermore, these cluster points will be bounded by boxes denoting the total space each occupant takes up. Finally, the GUI should show the occupancy count.
