@@ -63,15 +63,15 @@ Config File to achieve this (cFar changed to 20dB)
 
 
 
-### May 11th 
+## May 11th 
 
-## DBSCAN Clustering Algorithm 
+### DBSCAN Clustering Algorithm 
 
 - DB Clustering was implemented using the sklearn DBSCAN library
 - Data was stored in a CSV, which sampled point cloud data every second 
 - This was conducted as a live updating GUI was still within the prototyping stages
 
-## Configuration File Changes 
+### Configuration File Changes 
 - The Configuration file was changed to remove 'Peak Range Grouping' which clustered neighboring points into a single point. 
 This results in less sample points for the DBSCAN algorithm. 
 ```
