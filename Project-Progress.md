@@ -310,7 +310,8 @@ Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smooth
 <img src="https://github.com/richapat4/CSSE4011/assets/132624695/ca4126ec-9f12-4f77-817f-ed84ef8c767e" width="600">
 
 ## Final Result
-- Kalman filter to predict and track the human in the room.
-- Hungarian Algorithm to assign tracking ID's to cluster centres.
-
+Kalman filter to predict and track the human in the room, Hungarian Algorithm to assign tracking ID's to cluster centres.
+- Human activity is detected and tracking the movement
+- mmW radar sampling rate of 10Hz, Dashboard latency of 10Hz, GUI latency of 10Hz
+- GUI displays cluster , occupancy count and bounding boxes
 ...
