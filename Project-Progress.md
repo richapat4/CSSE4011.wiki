@@ -305,5 +305,5 @@ Gaussian Kernel = 2*radius + 1. Additionally the Sigma value controls the smooth
 <img src="https://github.com/richapat4/CSSE4011/assets/88353648/93f46366-4cd5-4703-8a8a-b05549129f95" width="400">
 
 ## May 25
-<img src="https://github.com/richapat4/CSSE4011/assets/132624695/c33cd5ef-6b47-43b8-ae92-b5b93716671f" width="600">
+<img src="https://github.com/richapat4/CSSE4011/assets/132624695/ca4126ec-9f12-4f77-817f-ed84ef8c767e" width="600">
 ...
