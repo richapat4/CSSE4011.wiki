@@ -314,7 +314,8 @@ Kalman filter to predict and track the human in the room, Hungarian Algorithm to
 - Human activity is detected and tracking the movement
 - mmW radar sampling rate of 10Hz, Dashboard latency of 10Hz, GUI latency of 10Hz
 - GUI displays cluster, trace, occupancy count and bounding boxes
+- Dashboard displays occupancy count and historical data. 
+
 <img src="https://github.com/richapat4/CSSE4011/assets/91168723/561075b1-fa91-444a-be2b-d3a6ac8d344b" width="600">
-- Dashboard displays occupancy count and historical data
 <img width="458" alt="Dashboard" src="https://github.com/richapat4/CSSE4011/assets/91168723/9b5128ca-50d1-491b-b774-abfb65d061b3">
 ...
