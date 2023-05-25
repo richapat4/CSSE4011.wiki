@@ -39,7 +39,7 @@ The scope of this project will include predicting the occupancy count of a room 
  This KPI measures the time it takes for the mmW radar system to detect occupancy, with an approximate update rate of 1Hz. A lower latency is desirable to provide real-time monitoring of room occupancy on the web dashboard. 
 
 - Accuracy - Local GUI: 
- This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with at least 70% accuracy. Methods of particle filtering and unsupervised learning should be employed to achieve this.
+ This KPI assesses the ability of the algorithm/machine learning method to interpret the mmW data and display room occupancy on the local GUI with accuracy of +-1 person. Methods of particle filtering and unsupervised learning should be employed to achieve this.
 
 - Latency - Local GUI: 
  This KPI measures the time it takes for the system to detect occupancy. A lower latency is desirable to provide real-time monitoring of room occupancy. The final product should have a latency of > 1Hz.
